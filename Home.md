@@ -1,6 +1,6 @@
 Welcome to the SOEN342- wiki!
 
-# Home
+# About
 Description
 
 # Team
