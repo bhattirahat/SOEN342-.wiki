@@ -4,8 +4,8 @@ Welcome to the SOEN342- wiki!
 Description
 
 ## Team
--Devin Kuriya 
--Rahat Bhatt 
--Mitchel Scott-Bond 
--Sharjanan Staniculas 
--Abdullah Al-Sayyed 
++ Devin Kuriya 
++ Rahat Bhatt 
++ Mitchel Scott-Bond 
+- Sharjanan Staniculas 
+- Abdullah Al-Sayyed 
