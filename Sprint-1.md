@@ -2,6 +2,15 @@
 
 Attendees: Everyone
 
-- Selection of the project was completed
-- All teammates were assigned to do comparative studies
-- 1 out of  2 elicitation technique was decided (survey)
+- In this first meeting we decided on the Food delivery App.
+- All teammates were assigned to do a comparative studies on one Food delivery App
+- Assigned Mobile App to each teammate:
+-- Uber eats - Rahat
+-- Doordash : Sharjanan
+-- Foo Tan Devin 
+-- Dominoes - abdullah 
+-- Skip the dish mitchel
+
+- 1 out of 2 elicitation technique was decided (survey)
+- Format of phase 1 report was discussed.
+
