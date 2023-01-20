@@ -1,6 +1,6 @@
 # Meeting #1: Date: Jan 19th, 2022 3:50 PM
 
-Attendees: Everyone
+Attendees: Whole team
 
 - In this first meeting we decided on the Food delivery App.
 - All teammates were assigned to do a comparative studies on one Food delivery App
@@ -12,5 +12,6 @@ Attendees: Everyone
     * SkipTheDishes : Mitchel
 
 - 1 out of 2 elicitation technique was decided (survey)
-- Format of phase 1 report was discussed.
+- Format/Submission of phase 1 report was discussed.
+- Next meeting planned for Monday January 23rd
 
