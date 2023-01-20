@@ -5,8 +5,8 @@ Description
 
 # Team
 Add members
--Devin Kuriya @devinKuriya
--Rahat Bhatt @bhattirahat
--Mitchel Scott-Bond @mitchelscottbond
--Sharjanan Staniculas @sharjanan
--Abdullah Al-Sayyed @Studyii
+Devin Kuriya 
+Rahat Bhatt 
+Mitchel Scott-Bond 
+Sharjanan Staniculas 
+Abdullah Al-Sayyed 
