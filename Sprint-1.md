@@ -8,7 +8,7 @@ Attendees: Whole team
     * Uber Eats : Rahat
     * DoorDash : Sharjanan
     * Foo Tan : Devin 
-    * Domino's Pizza : Abdullah 
+    * À la Carte Express : Abdullah 
     * SkipTheDishes : Mitchel
 
 - 1 out of 2 elicitation technique was decided (survey)
