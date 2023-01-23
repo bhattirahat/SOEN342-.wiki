@@ -15,6 +15,6 @@ Attendees: Whole team
 - Format/Submission of phase 1 report was discussed.
 - Next meeting planned for Monday January 23rd
 
-#Meeting #2: Date: Jan 23th, 2022 2:05 PM
+# Meeting #2: Date: Jan 23th, 2022 2:05 PM
 Attendees: Whole team
 
