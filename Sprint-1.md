@@ -26,7 +26,7 @@ Attendees: Whole team
     *  Abdullah: Feautres(5-10)
     *  Mitchel:Comparative Study, Ellication Technique
 
-Key Features:
+Key Features:Devin(0-4), Abdullah(5-10)
 * 0     - Obivous features such as orderign, filtering, payment, food is delivered, menus, order tracking, pickup option, scheduled ordering(Devin)
 * 1     - No Markup/Less Fees-->Use adds and higher restaurant fees 
 * 2     - Bottom Navigation Bar
