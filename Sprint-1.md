@@ -1,4 +1,4 @@
-* # Meeting #1: Date: Jan 19th, 2022 3:50 PM
+* # Meeting #1: Date: Jan 19th, 2023 3:50 PM
 
 Attendees: Whole team
 
@@ -15,7 +15,7 @@ Attendees: Whole team
 - Format/Submission of phase 1 report was discussed.
 - Next meeting planned for Monday January 23rd
 
-# Meeting #2: Date: Jan 23th, 2022 2:05 PM
+# Meeting #2: Date: Jan 23th, 2023 2:05 PM
 Attendees: Whole team
 - Reviewed Observations made by each member
 - 2 out of 2 elicitation technique was decided (survey and Comparative Study/Observations)
@@ -42,7 +42,7 @@ Key Features:Devin(0-4), Abdullah(5-10)
 Next meeting: Sunday 5pm
 
 
-# Meeting #3: Date: Jan 29th, 2022 7:00 PM
+# Meeting #3: Date: Jan 29th, 2023 7:00 PM
 Attendees: Whole team
 Location: Discord
 -Reviewed Sprint 1 Submission.
