@@ -41,3 +41,9 @@ Key Features:Devin(0-4), Abdullah(5-10)
 
 Next meeting: Sunday 5pm
 
+
+# Meeting #3: Date: Jan 29th, 2022 7:00 PM
+Attendees: Whole team
+Location: Discord
+-Reviewed Sprint 1 Submission.
+
