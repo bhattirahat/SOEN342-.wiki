@@ -48,5 +48,5 @@ Location: Discord
 * Reviewed Sprint 1 Submission.
 * Decided application name
 * Decided app logo
-
+* Submitted Phase 1 Report
 
