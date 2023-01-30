@@ -1,7 +1,7 @@
 Welcome to the SOEN342- wiki!
 
 # About
-Description
+Create a food delivery application that incorporates many features from the most popular food apps and meets the requirements that we have specified in our documentation.
 
 ## Team
 - Devin Kuriya @devinKuriya
