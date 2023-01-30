@@ -45,5 +45,8 @@ Next meeting: Sunday 5pm
 # Meeting #3: Date: Jan 29th, 2023 7:00 PM
 Attendees: Whole team
 Location: Discord
--Reviewed Sprint 1 Submission.
+* -Reviewed Sprint 1 Submission.
+* -Decided application name
+* -Decided app logo
+
 
