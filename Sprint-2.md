@@ -4,6 +4,15 @@ Attendees: Whole team via Discord
 
 Minutes: 
 
+Discussed the template for the vision document.
+Divided Tasks between teammates.  
+
 Tasks: 
 
-Next Meeting: 
+* Rahat : 
+* Mitchel :
+* Sharjanan :
+* Abdullah :
+* Devin : 
+
+Next Meeting: 20th February 2023
