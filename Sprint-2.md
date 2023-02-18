@@ -5,14 +5,14 @@ Attendees: Whole team via Discord
 Minutes: 
 
 Discussed the template for the vision document.
-Divided Tasks between teammates.  
+Divided sections of vision statement between each team member
 
-Tasks: 
+Sections for each Member:
 
-* Rahat : 
-* Mitchel :
-* Sharjanan :
-* Abdullah :
-* Devin : 
+* Rahat : StakeHolder Summary 
+* Mitchel : Positioning 
+* Sharjanan :User Summary, Product Perspective, 
+* Abdullah : User Environment
+* Devin : Key Stakeholder of User needs, Assumption and Dependencies.
 
 Next Meeting: 20th February 2023
