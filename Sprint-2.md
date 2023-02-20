@@ -10,7 +10,7 @@ Divided sections of vision statement between each team member
 Sections for each Member:
 
 * Rahat : StakeHolder Summary 
-* Mitchel : Positioning 
+* Mitchel : Positioning ,Introduction
 * Sharjanan :User Summary, Product Perspective, 
 * Abdullah : User Environment
 * Devin : Key Stakeholder of User needs, Assumption and Dependencies.
