@@ -25,8 +25,8 @@ Minutes:
 1. Reviewed notes form meeting with TA
 2. Planned review of current doc
 3. Assigned tasks for rest of the vision doc
-*Features split between the group
-*Risk and feasibility assigned to Mitch with help from Devin
-*Use case diagrams assigned to Rahat with help from Abdullah and Sharjanan
+* Features split between the group
+* Risk and feasibility assigned to Mitch with help from Devin
+* Use case diagrams assigned to Rahat with help from Abdullah and Sharjanan
 
 Next Meeting: To be scheduled during/after spring break
