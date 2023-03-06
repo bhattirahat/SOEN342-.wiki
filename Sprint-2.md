@@ -33,3 +33,8 @@ Next Meeting: To be scheduled during/after spring break
 
 # Meeting #3: Date: March 5th, 2023 8:00 PM
 
+Attendees: Whole team Location: Discord
+
+Reviewed Sprint 2 Submission.
+Submitted Phase 2 Report
+
