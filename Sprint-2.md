@@ -30,3 +30,6 @@ Minutes:
 * Use case diagrams assigned to Rahat with help from Abdullah and Sharjanan
 
 Next Meeting: To be scheduled during/after spring break
+
+# Meeting #3: Date: March 5th, 2023 8:00 PM
+
