@@ -7,7 +7,7 @@ To Do:
 Slides/Presentation:
 * Problem Definition: 
 * Purpose of the system: 
-* System Features: 
+* System Feature: 
 * Analysis of Risk/ Risk related to the system:  
 * Validation of the Requirements: 
 * Conclusion:
