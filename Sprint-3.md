@@ -12,11 +12,11 @@ Slides/Presentation:
 - Validation of the Requirements: 
 - Conclusion:
 
-Report:
+- Report:
 * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing
 * Add a section for the GUI. 
 
 
-Others:
+- Others:
 * Prototype—>Mainly done, have to add some features(ordering, AI, no markup, etc)
 * Individual Report(All have to submit one)
