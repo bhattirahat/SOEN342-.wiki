@@ -2,19 +2,19 @@
 
 Attendees: Whole team via Discord
 
-Minutes: 
-To Do:
--Slides/Presentation:
-    * Problem Definition: 
-    * Purpose of the system: 
-    * System Feature: 
-    * Analysis of Risk/ Risk related to the system:  
-    * Validation of the Requirements: 
-    * Conclusion:
+Minutes:
 
-- Report:
-    * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing
-    * Add a section for the GUI. 
+-Slides/Presentation: 
+    * Problem Definition:  
+    * Purpose of the system:  
+    * System Feature:  
+    * Analysis of Risk/ Risk related to the system:    
+    * Validation of the Requirements:   
+    * Conclusion:   
+
+- Report:  
+    * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing.  
+    * Add a section for the GUI.   
 
 
 - Others:
