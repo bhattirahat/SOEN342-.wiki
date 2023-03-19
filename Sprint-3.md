@@ -18,5 +18,5 @@ To Do:
 
 
 - Others:
- * Prototype—>Mainly done, have to add some features(ordering, AI, no markup, etc)
- * Individual Report(All have to submit one)
+ *Prototype—>Mainly done, have to add some features(ordering, AI, no markup, etc).
+ *Individual Report(All have to submit one).
