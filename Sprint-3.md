@@ -2,7 +2,7 @@
 
 Attendees: Whole team via Discord
 
-Minutes:
+Minutes:  
 
 -Slides/Presentation: 
     * Problem Definition:  
