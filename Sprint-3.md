@@ -4,7 +4,7 @@ Attendees: Whole team via Discord
 
 Minutes:  
 
--Slides/Presentation: 
+-Slides/Presentation:     
     * Problem Definition:  
     * Purpose of the system:  
     * System Feature:  
