@@ -5,8 +5,8 @@ Attendees: Whole team via Discord
 Minutes: 
 To Do:
 Slides/Presentation:
-*     Problem Definition: 
-*     Purpose of the system: 
+*Problem Definition: 
+*Purpose of the system: 
 *     System Features: 
 *     Analysis of Risk/ Risk related to the system:  
 *     Validation of the Requirements: 
