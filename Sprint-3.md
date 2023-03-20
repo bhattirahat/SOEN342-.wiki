@@ -5,18 +5,20 @@ Attendees: Whole team via Discord
 Minutes:  
 
 -Slides/Presentation:     
-    * Problem Definition:  
-    * Purpose of the system:  
-    * System Feature:  
-    * Analysis of Risk/ Risk related to the system:    
-    * Validation of the Requirements:   
-    * Conclusion:   
+    * Problem Definition:  Devin
+    * Purpose of the system:Abdullah  
+    * System Feature:  Rahat
+    * Analysis of Risk/ Risk related to the system: Mitch
+    * Validation of the Requirements: Sharjanan   
+    * Conclusion:   Devin
 
 - Report:  
-    * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing.  
-    * Add a section for the GUI.   
+    * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing:  Abdullah & Mitch & Sharjanan
+    * Add a section for the GUI:   Rahat & Devin
 
 
 - Others:
-    * Prototype—>Mainly done, have to add some features(ordering, AI, no markup, etc).
-    * Individual Report(All have to submit one).
+    * Prototype—>Mainly done, have to add some features(ordering, AI, no markup, etc):Devin & Rahat
+    * Individual Report(All have to submit one)
+
+Next meeting: April 5th? after meeting with TA potentially
