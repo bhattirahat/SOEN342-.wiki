@@ -5,12 +5,12 @@ Attendees: Whole team via Discord
 Minutes:  
 
 -Slides/Presentation:     
-    * Problem Definition:  Devin
-    * Purpose of the system:Abdullah  
-    * System Feature:  Rahat
-    * Analysis of Risk/ Risk related to the system: Mitch
-    * Validation of the Requirements: Sharjanan   
-    * Conclusion:   Devin
+    * Problem Definition:  Devin 
+    * Purpose of the system:Abdullah   
+    * System Feature:  Rahat 
+    * Analysis of Risk/ Risk related to the system: Mitch 
+    * Validation of the Requirements: Sharjanan    
+    * Conclusion:   Devin 
 
 - Report:  
     * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing:  Abdullah & Mitch & Sharjanan
