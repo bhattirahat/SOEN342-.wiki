@@ -14,7 +14,7 @@ Minutes:
 
 - Report:  
     * Add a section quality assurance and change management.—>Also acceptance tests, ad hoc testing:  Abdullah & Mitch & Sharjanan
-    * Add a section for the GUI:   Rahat & Devin
+    * Add a section for the GUI:   Rahat & Devin
 
 
 - Others:
