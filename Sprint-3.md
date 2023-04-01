@@ -22,3 +22,13 @@ Minutes:
     * Individual Report(All have to submit one)
 
 Next meeting: April 5th? after meeting with TA potentially
+
+# Meeting #2: Date: March 28th, 2023 2:00 PM
+
+Attendees: Devin, Rahat via Discord
+
+Minutes:  
+
+- UI was created and prototype was made
+- Report parts concerning the GUI were split
+
