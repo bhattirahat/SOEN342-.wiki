@@ -32,3 +32,14 @@ Minutes:
 - UI was created and prototype was made
 - Report parts concerning the GUI were split
 
+# Meeting #3: Date: April 9th, 2023 8:00 PM
+
+Attendees: All via Discord
+
+Minutes:  
+
+- Final Report was formatted and reviewed
+- Slides for presentation were reviewed
+- Presentation parts were assigned and practiced
+
+Next Meeting: Wed April 12th 12:15-12:40 Final Presentation
